@@ -272,3 +272,4 @@ class MainActivity : Activity() {
         setContentView(scroll)
     }
 }
+Test MainActivity Screen
