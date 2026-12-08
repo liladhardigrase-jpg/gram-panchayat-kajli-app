@@ -64,9 +64,17 @@ class MainActivity : Activity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        homeScreen()
-    }
+    super.onCreate(savedInstanceState)
+
+    val test = TextView(this)
+    test.text = "ग्रामपंचायत काजळी\nअ‍ॅप सुरू झाले आहे!"
+    test.textSize = 24f
+    test.setTextColor(Color.BLACK)
+    test.gravity = Gravity.CENTER
+    test.setBackgroundColor(Color.WHITE)
+
+    setContentView(test)
+}
 
     private fun homeScreen() {
         val root = screen()
